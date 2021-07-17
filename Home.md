@@ -1,9 +1,10 @@
 # ПОДСТАВКА С ВРАЩЕНИЕМ DIY НА ATTINY85
 Рассказываю, как сделать своими руками подставку с вращением под управлением микроконтроллера ATTINY85 или Arduino, которая поможет делать красивые видео товаров со всех сторон.
-
-Видео по созданию сервопривода непрерывного вращения из распространенного SG90 по адресу: https://youtu.be/ETVMpn3cZwM
-
-Видео по прошивке микроконтроллеров ATTINY при помощи ARDUINO по адресу: https://youtu.be/_aGBYGrZLdw
+Обязательно пригодится:
+* Видео по созданию сервопривода непрерывного вращения из распространенного SG90 по адресу: https://youtu.be/ETVMpn3cZwM
+* https://github.com/dbprof/servo-spin
+* Видео по прошивке микроконтроллеров ATTINY при помощи ARDUINO по адресу: https://youtu.be/_aGBYGrZLdw
+* https://github.com/dbprof/attiny-blink-test
 
 Для сборки понадобится:
 1 х распределительная коробка - https://leroymerlin.ru/product/korobka-raspredelitelnaya-tdm-sp-d103h50-mm-18539709/
