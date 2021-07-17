@@ -4,6 +4,9 @@
 * Видео по созданию сервопривода непрерывного вращения из распространенного SG90 по адресу: https://youtu.be/ETVMpn3cZwM (Описание на GitHub: https://github.com/dbprof/servo-spin)
 * Видео по прошивке микроконтроллеров ATTINY при помощи ARDUINO по адресу: https://youtu.be/_aGBYGrZLdw (Описание на GitHub: https://github.com)/dbprof/attiny-blink-test
 
+Видео по сборке: 
+[![Видео](https://github.com/dbprof/spin-base/blob/main/video3.jpg)](https://youtu.be/5YEnX3Fy2bg)
+
 Для сборки понадобится:
 * 1 х распределительная коробка - https://leroymerlin.ru/product/korobka-raspredelitelnaya-tdm-sp-d103h50-mm-18539709/
 * 1 х заглушка - https://leroymerlin.ru/product/zaglushka-110-mm-equation-s-shumopogloshcheniem-81952636/
@@ -18,7 +21,3 @@
 Собираем по схеме:
 ![Схема подключения](https://github.com/dbprof/spin-base/blob/main/spin_base_maket.jpg)
 ![Схема подключения](https://github.com/dbprof/spin-base/blob/main/spin_base.jpg)
-
-Видео по сборке: 
-[![Видео](https://github.com/dbprof/spin-base/blob/main/video3.jpg)](https://youtu.be/5YEnX3Fy2bg)
-
