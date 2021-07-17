@@ -20,4 +20,7 @@
 
 Собираем по схеме:
 ![Схема подключения](https://github.com/dbprof/spin-base/blob/main/spin_base_maket.jpg)
+
+***
+
 ![Схема подключения](https://github.com/dbprof/spin-base/blob/main/spin_base.jpg)
